@@ -19,12 +19,12 @@
   <meta name="author" content="Pt.ll">
   <meta name="keywords" content="">
   
-    <meta name="description" content="本文共计 9 万字，祝各位阅读愉快！  # February # 2.9 开始写日记！ 来就先切了道 CF985F，注意在第 16 个点会 WA，因为你代码的哈希如果没有取模会造成冲突，可以考虑取模来解决。 接着是 P3065，不难想到把值都扔上 Trie 树，但你会发现贪心是错的，你没法确定字典序。 如： 1232accacb 由此发现贪心是错的。 因为会存在优先级的顺序，所以我们可以根据钦定">
+    <meta name="description" content="本文共计 99000 字，祝各位阅读愉快！  # February # 2.9 开始写日记！ 来就先切了道 CF985F，注意在第 16 个点会 WA，因为你代码的哈希如果没有取模会造成冲突，可以考虑取模来解决。 接着是 P3065，不难想到把值都扔上 Trie 树，但你会发现贪心是错的，你没法确定字典序。 如： 1232accacb 由此发现贪心是错的。 因为会存在优先级的顺序，所以我们可以根">
 <meta property="og:type" content="article">
 <meta property="og:title" content="2026 日记">
 <meta property="og:url" content="https://pt-ll.github.io/2026/05/29/2026%20%E6%97%A5%E8%AE%B0/index.html">
 <meta property="og:site_name" content="Pt.ll&#39;s blog">
-<meta property="og:description" content="本文共计 9 万字，祝各位阅读愉快！  # February # 2.9 开始写日记！ 来就先切了道 CF985F，注意在第 16 个点会 WA，因为你代码的哈希如果没有取模会造成冲突，可以考虑取模来解决。 接着是 P3065，不难想到把值都扔上 Trie 树，但你会发现贪心是错的，你没法确定字典序。 如： 1232accacb 由此发现贪心是错的。 因为会存在优先级的顺序，所以我们可以根据钦定">
+<meta property="og:description" content="本文共计 99000 字，祝各位阅读愉快！  # February # 2.9 开始写日记！ 来就先切了道 CF985F，注意在第 16 个点会 WA，因为你代码的哈希如果没有取模会造成冲突，可以考虑取模来解决。 接着是 P3065，不难想到把值都扔上 Trie 树，但你会发现贪心是错的，你没法确定字典序。 如： 1232accacb 由此发现贪心是错的。 因为会存在优先级的顺序，所以我们可以根">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/0iebop2w.png">
 <meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/t6knz9a3.png">
@@ -47,8 +47,10 @@
 <meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/ggjz2b88.webp">
 <meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/gszsa0mb.webp">
 <meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/2jz3pizx.webp">
+<meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/0ah10p3o.webp">
+<meta property="og:image" content="https://cdn.luogu.com.cn/upload/image_hosting/l23p0wyz.webp">
 <meta property="article:published_time" content="2026-05-29T12:52:59.456Z">
-<meta property="article:modified_time" content="2026-11-26T15:16:45.962Z">
+<meta property="article:modified_time" content="2026-12-31T09:50:56.951Z">
 <meta property="article:author" content="Pt.ll">
 <meta property="article:tag" content="Record">
 <meta name="twitter:card" content="summary_large_image">
@@ -260,7 +262,7 @@
       <span class="post-meta mr-2">
         <i class="iconfont icon-chart"></i>
         
-          46k 字
+          49k 字
         
       </span>
     
@@ -271,7 +273,7 @@
         
         
         
-          380 分钟
+          412 分钟
         
       </span>
     
@@ -314,7 +316,7 @@
               <div class="markdown-body">
                 
                 <blockquote>
-<p>本文共计 9 万字，祝各位阅读愉快！</p>
+<p>本文共计 99000 字，祝各位阅读愉快！</p>
 </blockquote>
 <h1 id="february"><a class="markdownIt-Anchor" href="#february">#</a> February</h1>
 <h2 id="29"><a class="markdownIt-Anchor" href="#29">#</a> 2.9</h2>
@@ -1933,7 +1935,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <p>咋 B 组马上放假了就来折腾我们了啊，明天早上和 B 组联考，下午周赛，有点死了。</p>
 <p>好累。?\cold</p>
 <p>晚上还有学长来了（CQBZ 特别篇）。</p>
-<p>8.22</p>
+<h2 id="822"><a class="markdownIt-Anchor" href="#822">#</a> 8.22</h2>
 <p>上午模拟赛，T2 QOJ 最优解为何 TLE， <code>ev.size()-1</code>  -&gt;  <code>(ll)ev.size()-1</code> ，CNM 的世界。</p>
 <p>下午依旧周赛，T3 不知道做了多少遍了还在，直接跳过。</p>
 <p>T5 是之前和谁讨论过的一道满级题目，2min 追忆后切了。</p>
@@ -3171,9 +3173,343 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 <li>赛时如果想冲正解先把后续的暴力和拍子打好</li>
 </ul>
 <p><a target="_blank" rel="noopener" href="https://vjudge.net/user/Ptzyc">80 位 + 1800 通过祭</a></p>
-<p>这将是我在 NOIP 前的所有记录了，咋说呢，这篇文章存在一些私人生活以及题目的记录，谁也没想到这记录已经快 10 个月了，时间过得真的挺快的，之前让 Qwen 找过这篇文章的一些错误，发现还挺多，改了一些剩下的再说吧。</p>
-<p>以上是 Pt.ll/Ptzyc 在 NOIP 2026 前的全部记录了，本文共计 9 万字 &amp; 4400 行，感谢各位的阅读。</p>
+<p>这将是我在 NOIP 前的所有记录了，谁也没想到这记录已经快 10 个月了，时间过得真的挺快的。</p>
+<p>之前也让 Qwen 找过这篇文章的一些错误，改了一些，剩下的再说吧。</p>
+<p>我之前一直在怀疑自己相较于去年到底进步没有，这种怀疑在 NOIP 前尤为强烈，但我们只能做到静待花开。</p>
 <p>NOIP 2026 RP++。</p>
+<h1 id="december"><a class="markdownIt-Anchor" href="#december">#</a> December</h1>
+<h2 id="121-122"><a class="markdownIt-Anchor" href="#121-122">#</a> 12.1 - 12.2</h2>
+<p>滚回去学文化。</p>
+<p>你谷管理员终于审核 PLOI R1 了，但咋有 13 个错误。</p>
+<h2 id="123"><a class="markdownIt-Anchor" href="#123">#</a> 12.3</h2>
+<p>成绩出来了：100 + 76 + 8，希望有 APIO。</p>
+<h2 id="124"><a class="markdownIt-Anchor" href="#124">#</a> 12.4</h2>
+<p>看了看全省的榜，似乎排在 56 位，能有 APIO 吗。</p>
+<p>又找它聊了好多，我一直知道我是个咋样的人，我也一直是个很烂的人，<a target="_blank" rel="noopener" href="https://chatgpt.com/share/6b137c19-e774-83e8-b662-c915f5f650c8">record</a>。</p>
+<h2 id="125"><a class="markdownIt-Anchor" href="#125">#</a> 12.5</h2>
+<p>终于不用学文化了。</p>
+<p>回到机房改改 PLOI R1。</p>
+<p>C 老开了个小会，一堆人退役了，机房高一只剩下 9 个人了。</p>
+<p>不是咋一班的 5 个要停课啊，我咋还要写周末作业。</p>
+<p>开了个新专题，我咋又有一堆东西没写过。</p>
+<p>开 <a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P5503">P5503</a> 我咋秒了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P5503">P5503 [JSOI2016] 灯塔</a></li>
+</ul>
+<p>这题真简单吧。</p>
+<p>考虑可以正着扫一遍，再倒着扫一遍，两遍扫描取最大值。</p>
+<p>下面只考虑 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi><mo>&lt;</mo><mi>i</mi></mrow><annotation encoding="application/x-tex">j &lt; i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.85396em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.65952em;vertical-align:0em;"></span><span class="mord mathnormal">i</span></span></span></span> 的情况，把只和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.65952em;vertical-align:0em;"></span><span class="mord mathnormal">i</span></span></span></span> 有关的领到一边：</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub><mo>+</mo><mi>p</mi><mo>≥</mo><msub><mi>h</mi><mi>j</mi></msub><mo>+</mo><mo stretchy="false">⌈</mo><msqrt><mrow><mi>i</mi><mo>−</mo><mi>j</mi></mrow></msqrt><mo stretchy="false">⌉</mo></mrow><annotation encoding="application/x-tex">h_i + p \ge h_j + \lceil \sqrt {i - j} \rceil
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.84444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.8304100000000001em;vertical-align:-0.19444em;"></span><span class="mord mathnormal">p</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.980548em;vertical-align:-0.286108em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.311664em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286108em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:1.24em;vertical-align:-0.27358499999999997em;"></span><span class="mopen">⌈</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.966415em;"><span class="svg-align" style="top:-3.2em;"><span class="pstrut" style="height:3.2em;"></span><span class="mord" style="padding-left:1em;"><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span></span></span><span style="top:-2.9264150000000004em;"><span class="pstrut" style="height:3.2em;"></span><span class="hide-tail" style="min-width:1.02em;height:1.28em;"><svg width='400em' height='1.28em' viewBox='0 0 400000 1296' preserveAspectRatio='xMinYMin slice'><path d='M263,681c0.7,0,18,39.7,52,119
+c34,79.3,68.167,158.7,102.5,238c34.3,79.3,51.8,119.3,52.5,120
+c340,-704.7,510.7,-1060.3,512,-1067
+l0 -0
+c4.7,-7.3,11,-11,19,-11
+H40000v40H1012.3
+s-271.3,567,-271.3,567c-38.7,80.7,-84,175,-136,283c-52,108,-89.167,185.3,-111.5,232
+c-22.3,46.7,-33.8,70.3,-34.5,71c-4.7,4.7,-12.3,7,-23,7s-12,-1,-12,-1
+s-109,-253,-109,-253c-72.7,-168,-109.3,-252,-110,-252c-10.7,8,-22,16.7,-34,26
+c-22,17.3,-33.3,26,-34,26s-26,-26,-26,-26s76,-59,76,-59s76,-60,76,-60z
+M1001 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.27358499999999997em;"><span></span></span></span></span></span><span class="mclose">⌉</span></span></span></span></span></p>
+<p>发现对于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">⌈</mo><msqrt><mrow><mi>i</mi><mo>−</mo><mi>j</mi></mrow></msqrt><mo stretchy="false">⌉</mo></mrow><annotation encoding="application/x-tex">\lceil \sqrt {i - j} \rceil</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.0675400000000002em;vertical-align:-0.25em;"></span><span class="mopen">⌈</span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8175400000000002em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span></span></span><span style="top:-2.77754em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg width='400em' height='1.08em' viewBox='0 0 400000 1080' preserveAspectRatio='xMinYMin slice'><path d='M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.22245999999999988em;"><span></span></span></span></span></span><span class="mclose">⌉</span></span></span></span> 贡献的区间是确定的，而一共会贡献 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msqrt><mi>n</mi></msqrt></mrow><annotation encoding="application/x-tex">\sqrt {n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.04em;vertical-align:-0.23972em;"></span><span class="mord sqrt"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8002800000000001em;"><span class="svg-align" style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord" style="padding-left:0.833em;"><span class="mord mathnormal">n</span></span></span><span style="top:-2.76028em;"><span class="pstrut" style="height:3em;"></span><span class="hide-tail" style="min-width:0.853em;height:1.08em;"><svg width='400em' height='1.08em' viewBox='0 0 400000 1080' preserveAspectRatio='xMinYMin slice'><path d='M95,702
+c-2.7,0,-7.17,-2.7,-13.5,-8c-5.8,-5.3,-9.5,-10,-9.5,-14
+c0,-2,0.3,-3.3,1,-4c1.3,-2.7,23.83,-20.7,67.5,-54
+c44.2,-33.3,65.8,-50.3,66.5,-51c1.3,-1.3,3,-2,5,-2c4.7,0,8.7,3.3,12,10
+s173,378,173,378c0.7,0,35.3,-71,104,-213c68.7,-142,137.5,-285,206.5,-429
+c69,-144,104.5,-217.7,106.5,-221
+l0 -0
+c5.3,-9.3,12,-14,20,-14
+H400000v40H845.2724
+s-225.272,467,-225.272,467s-235,486,-235,486c-2.7,4.7,-9,7,-19,7
+c-6,0,-10,-1,-12,-3s-194,-422,-194,-422s-65,47,-65,47z
+M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.23972em;"><span></span></span></span></span></span></span></span></span> 个区间，然后就做完了，你可以考虑维护单调队列一个个区间跑，也可以写个 st 表查询区间最大值即可。</p>
+<p>显然 st 表要好写点。</p>
+<p>你干了就要认啊，你为啥不认啊。</p>
+<p>?\cold</p>
+<p>我真的好累啊，每天要笑着面对其他人，我也好想玩啊，但我要向前啊。</p>
+<p>我，还需要活着吗。</p>
+<p>活下去。</p>
+<p>当我觉得会对其他人造成负面影响时就自己识相点离开吧。</p>
+<p>虽然和母亲交流了一下，但我知道没有任何用。</p>
+<p>还是崩溃了啊，我为何手在抖啊，又是又笑又哭啊。</p>
+<p>这种东西只需要自己一个人看到就好了。</p>
+<p>等到所有人都不需要我的时候就自己离开吧。?\cold</p>
+<h2 id="126"><a class="markdownIt-Anchor" href="#126">#</a> 12.6</h2>
+<p>我咋还要写作业。</p>
+<h2 id="127"><a class="markdownIt-Anchor" href="#127">#</a> 12.7</h2>
+<p>依旧文化课。</p>
+<p>咋还有 THUPC 啊。</p>
+<p>晚上咋还要补英语，咋就剩 50min 了。</p>
+<h2 id="128"><a class="markdownIt-Anchor" href="#128">#</a> 12.8</h2>
+<p>我明天不想化妆。</p>
+<p>舍友流感了，我晚自习排练的时候还少穿了一件，但还是失败了（我现在身体素质这么强吗）。</p>
+<p>不是，排练完咋就只有 30min 了。</p>
+<h2 id="129"><a class="markdownIt-Anchor" href="#129">#</a> 12.9</h2>
+<p>129 合唱，咋其他人全去排练了我们还要上节生物。</p>
+<p>还是被迫化妆。</p>
+<p>咋是第二啊，不是特等咋是 1，2，3，4 啊，要被骂黑幕了。</p>
+<p>球衣到账。</p>
+<p>所有老师觉得其他老师布置的作业比较少造成的后果是我得早起补作业。</p>
+<h2 id="1210"><a class="markdownIt-Anchor" href="#1210">#</a> 12.10</h2>
+<p>咋球衣刚到账阿森纳就输了。</p>
+<p>感觉最近脚感见长啊。</p>
+<p>为何说我骂到脸上也觉得是别人的问题啊，我就只是想把话题绕过去让自己好受点啊。</p>
+<p>我似乎就该憋着。</p>
+<p>我就这么让人讨厌吗。</p>
+<p>或许像我这样的人就不该得到爱吧。</p>
+<p>笑着活下去，开不开心已经不重要了。?\cold</p>
+<p>依旧补英语，依旧只剩 50min。</p>
+<h2 id="1211"><a class="markdownIt-Anchor" href="#1211">#</a> 12.11</h2>
+<p>依旧文化课。</p>
+<p>只有有价值才配活下去吗。</p>
+<h2 id="1212"><a class="markdownIt-Anchor" href="#1212">#</a> 12.12</h2>
+<p>咋早上还要考个语文。</p>
+<p>感觉回到机房脑袋空空。</p>
+<p>不是，为啥比赛不给我 Rated 啊。</p>
+<p>中午踢球，外脚背传中咋传高了就进了。</p>
+<p>下午才把 <a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P5787">P5787</a> 给写了。</p>
+<p>但是：</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-keyword">if</span> (L&lt;=mid) &#123;<br>    <span class="hljs-built_in">add</span>(pos&lt;&lt;<span class="hljs-number">1</span>,l,mid,L,R,x);<br>&#125;<br><span class="hljs-keyword">else</span> &#123;<br>    <span class="hljs-built_in">add</span>(pos&lt;&lt;<span class="hljs-number">1</span>|<span class="hljs-number">1</span>,mid<span class="hljs-number">+1</span>,r,L,R,x);<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>亮点自寻。</p>
+<p>这就是学文化后的手感吗。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P5787">P5787 【模板】线段树分治 / 二分图</a></li>
+</ul>
+<p>这个板子我咋没写过。</p>
+<p>扩展域 DSU 好像是今年 4.7 学的，没想到这题能用。</p>
+<p>考虑建立一颗线段树，每个下标记录时间段，同时记录一下完全覆盖这个区间的边。</p>
+<p>我们考虑判定二分图有啥方法，首先是转化成奇环，但这题显然不太好做，另一个是扩展域 DSU，具体见 <a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P1525">P1525</a>。</p>
+<p>考虑建立一个可撤销扩展域 DSU，在线段树上进入这个子树时，把完全包含这个子树的边记录一下，退出时就撤销即可。</p>
+<h2 id="1213"><a class="markdownIt-Anchor" href="#1213">#</a> 12.13</h2>
+<p>THUPC 咋封榜才做出来 I，咋只有 4 道题。</p>
+<p>中午依旧麦当劳解决。</p>
+<h2 id="1214-1215"><a class="markdownIt-Anchor" href="#1214-1215">#</a> 12.14 - 12.15</h2>
+<p>依旧文化课。</p>
+<p>不是，停课的咋打了两天的 CF 啊，我也想打。</p>
+<p>@Danielcdo 你咋刚上紫又掉了。</p>
+<h2 id="1216"><a class="markdownIt-Anchor" href="#1216">#</a> 12.16</h2>
+<p>原班考月考，我们上了一上午的化学和一下午的生物。</p>
+<p>生物不会马上补完了吧。</p>
+<p>JMR 做的网站挺好玩的。</p>
+<p>中午发现发钩子了，终于七勾了。</p>
+<h2 id="1217"><a class="markdownIt-Anchor" href="#1217">#</a> 12.17</h2>
+<p>咋变成一早上数学和一下午的物理。</p>
+<p>不是生物真补完了啊，坏了，要跟原班上课了。</p>
+<p>我到底成绩怎么样，我到底是个怎样的人。</p>
+<p>我真的只是想晚点睡而已，你明知道那句话最伤我心却还是要说。</p>
+<p>到底哪个才是最真实的我。?\cold</p>
+<h2 id="1218"><a class="markdownIt-Anchor" href="#1218">#</a> 12.18</h2>
+<p>中午和朱校长一起吃了个饭，本来不想带我妈去的，但她还是去了，和她说一会话，朱校长就知道我为何不想让她去了。</p>
+<p>下午随便看了看题目，我好像开心不起来啊。</p>
+<p>我挺想看复联 5 的，但身边似乎没有人啊。</p>
+<p>不想和她再聊了。</p>
+<h2 id="1219"><a class="markdownIt-Anchor" href="#1219">#</a> 12.19</h2>
+<p>依旧写作业，咋语文写了这么久，还是学校舒服点。</p>
+<h2 id="1220"><a class="markdownIt-Anchor" href="#1220">#</a> 12.20</h2>
+<p>我也要打省选模拟赛吗。</p>
+<p>咋全都没写作业。</p>
+<p>最后打的分还挂了。</p>
+<h2 id="1221"><a class="markdownIt-Anchor" href="#1221">#</a> 12.21</h2>
+<p>依旧文化课，终于回原班上生物了。</p>
+<h2 id="1222"><a class="markdownIt-Anchor" href="#1222">#</a> 12.22</h2>
+<p>文化，咋股价掉的这么凶啊，游戏有点亏了。</p>
+<h2 id="1223"><a class="markdownIt-Anchor" href="#1223">#</a> 12.23</h2>
+<p>作业好多，左眼上一直突突是啥情况。</p>
+<h2 id="1224"><a class="markdownIt-Anchor" href="#1224">#</a> 12.24</h2>
+<p>50 min 写 3 张理科卷子吗，有点意思。</p>
+<p>左眼咋还是突突。</p>
+<p>感觉我有好多事情要做啊，要背书（哦，好像所有学科都要求背诵点东西），要准备周天晚上的考试，要背周一听写的英语单词，这就是补课的强度吗，我真的好累啊。</p>
+<p>路上她跟我说我跟服务员说的语气比跟她礼貌多了。</p>
+<h2 id="1225"><a class="markdownIt-Anchor" href="#1225">#</a> 12.25</h2>
+<p>中午得知了周天停课的消息。</p>
+<p>不用复习单词了，不用背书了，不用准备考试了。</p>
+<p>我妈拿我电脑办理签证，我只能在旁边等她办完，正好休息一下，看会手机，这几天太累了。</p>
+<p>结果她对我一直看手机不满，有没有搞清楚我看手机是因为在等她。</p>
+<p>我只是想放松一下啊。</p>
+<p>感觉演的像一点就不会有这些问题了吧，我只需要在她们面前装好一点，就可以了吧。?\cold</p>
+<h2 id="1226"><a class="markdownIt-Anchor" href="#1226">#</a> 12.26</h2>
+<p>最后一节语文课。</p>
+<p>停课啦（晚上还要打 CF）。</p>
+<p>咋简单题模拟赛打炸了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://codeforces.com/problemset/problem/1313/E">T3 CF1313E Concatenation with intersection</a></li>
+</ul>
+<p><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/lrehntu3">link</a></p>
+<p>先考虑一个 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>O</mi><mo stretchy="false">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">O(n^2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1.064108em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.02778em;">O</span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">n</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141079999999999em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span> 的做法。</p>
+<p>我们可以考虑枚举作为开头和结尾的点，分别记为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi></mrow><annotation encoding="application/x-tex">i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.65952em;vertical-align:0em;"></span><span class="mord mathnormal">i</span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>j</mi></mrow><annotation encoding="application/x-tex">j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.85396em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span></span></span></span>。</p>
+<p>发现可以通过哈希和二分处理出来以一个定点作为起点 / 终点的最远的可以作为前 / 后缀的点，记录这个区间长度为 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><msub><mi>a</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">ma_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.58056em;vertical-align:-0.15em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 和 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><msub><mi>b</mi><mi>j</mi></msub></mrow><annotation encoding="application/x-tex">mb_j</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.980548em;vertical-align:-0.286108em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.311664em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286108em;"><span></span></span></span></span></span></span></span></span></span>。</p>
+<p>发现首先需要满足 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><mi>m</mi><msub><mi>b</mi><mi>j</mi></msub><mo>≥</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">ma_i + mb_j \ge m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.73333em;vertical-align:-0.15em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.980548em;vertical-align:-0.286108em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.311664em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286108em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.43056em;vertical-align:0em;"></span><span class="mord mathnormal">m</span></span></span></span>，同时发现他们覆盖的部分有 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><mi>m</mi><msub><mi>b</mi><mi>j</mi></msub><mo>−</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">ma_i + mb_j - m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.73333em;vertical-align:-0.15em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.980548em;vertical-align:-0.286108em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.311664em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286108em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.43056em;vertical-align:0em;"></span><span class="mord mathnormal">m</span></span></span></span> 个地方需要删除，而对于 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.43056em;vertical-align:0em;"></span><span class="mord mathnormal">a</span></span></span></span> 我们发现钦定了起始点，所以只能删掉一个后缀，同理，<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>b</mi></mrow><annotation encoding="application/x-tex">b</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.69444em;vertical-align:0em;"></span><span class="mord mathnormal">b</span></span></span></span> 就只能删一个前缀。</p>
+<p>先考虑 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>≤</mo><mi>j</mi><mo>−</mo><msub><mi>m</mi><mi>b</mi></msub><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i \le j - m_b + 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.79549em;vertical-align:-0.13597em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.85396em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.73333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.33610799999999996em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.64444em;vertical-align:0em;"></span><span class="mord">1</span></span></span></span> 的情况，你需要满足删掉后依旧存在重合区间，假设 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi></mrow><annotation encoding="application/x-tex">a</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.43056em;vertical-align:0em;"></span><span class="mord mathnormal">a</span></span></span></span> 删掉了 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.69444em;vertical-align:0em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span></span></span></span> 个值，即：</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo>+</mo><mi>m</mi><msub><mi>a</mi><mi>i</mi></msub><mo>−</mo><mn>1</mn><mo>−</mo><mi>k</mi><mo>≥</mo><mi>j</mi><mo>−</mo><mi>m</mi><msub><mi>b</mi><mi>i</mi></msub><mo>+</mo><mn>1</mn><mo>+</mo><mo stretchy="false">(</mo><mi>m</mi><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><mi>m</mi><msub><mi>b</mi><mi>j</mi></msub><mo>−</mo><mi>m</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">i + ma_i - 1 - k \ge j - mb_i + 1 + (ma_i + mb_j - m)
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.74285em;vertical-align:-0.08333em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.73333em;vertical-align:-0.15em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.72777em;vertical-align:-0.08333em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.83041em;vertical-align:-0.13597em;"></span><span class="mord mathnormal" style="margin-right:0.03148em;">k</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.85396em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.84444em;vertical-align:-0.15em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.72777em;vertical-align:-0.08333em;"></span><span class="mord">1</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.980548em;vertical-align:-0.286108em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.311664em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286108em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">m</span><span class="mclose">)</span></span></span></span></span></p>
+<p>化简一下：</p>
+<p><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>i</mi><mo>+</mo><mi>m</mi><mo>−</mo><mn>2</mn><mo>≥</mo><mi>j</mi></mrow><annotation encoding="application/x-tex">i + m - 2 \ge j
+</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.74285em;vertical-align:-0.08333em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.66666em;vertical-align:-0.08333em;"></span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.78041em;vertical-align:-0.13597em;"></span><span class="mord">2</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.85396em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span></span></span></span></span></p>
+<p>再讨论一下 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>&gt;</mo><mi>j</mi><mo>−</mo><msub><mi>m</mi><mi>b</mi></msub><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">i &gt; j - m_b + 1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.69862em;vertical-align:-0.0391em;"></span><span class="mord mathnormal">i</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">&gt;</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.85396em;vertical-align:-0.19444em;"></span><span class="mord mathnormal" style="margin-right:0.05724em;">j</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.73333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">m</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.33610799999999996em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.64444em;vertical-align:0em;"></span><span class="mord">1</span></span></span></span> 的情况发现和这个式子是一样的，加上之前的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><mi>m</mi><msub><mi>b</mi><mi>j</mi></msub><mo>≥</mo><mi>m</mi></mrow><annotation encoding="application/x-tex">ma_i + mb_j \ge m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.73333em;vertical-align:-0.15em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">a</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.980548em;vertical-align:-0.286108em;"></span><span class="mord mathnormal">m</span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.311664em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.05724em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.286108em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2777777777777778em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.43056em;vertical-align:0em;"></span><span class="mord mathnormal">m</span></span></span></span> 一共是两个条件，显然是一个简单的二维偏序问题，扫面线加树状数组就做完了。</p>
+<p>不是，咋还卡 hash 啊。</p>
+<h2 id="1227"><a class="markdownIt-Anchor" href="#1227">#</a> 12.27</h2>
+<p>打 CF 依旧掉分。</p>
+<p>颓了一天。</p>
+<p>AI 哥牛逼完了。</p>
+<p>晚练依旧看错题。</p>
+<h2 id="1228"><a class="markdownIt-Anchor" href="#1228">#</a> 12.28</h2>
+<p>咋半夜体温飙到 37.2 了。</p>
+<p>依旧先改晚练和模拟赛。</p>
+<p>改了改模拟赛 T4。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P18164">T4 P18164 [JOISC 2012] 装饰大楼 2 / Building 2</a></li>
+</ul>
+<p>挺有意思的一道题目。</p>
+<p>考虑一个弱化版：</p>
+<blockquote>
+<p>给定一棵树，要求处理出每一条以深度最小的那个点为一个端点 LIS/LDS 的最大值。</p>
+</blockquote>
+<p>考虑这个题似乎就是求一个点和它子树内的树所组成的链的 LIS/LDS 的最大值。</p>
+<p>我们可以考虑先按照 dfn 序转化成序列问题来求解。</p>
+<p>考虑先只讨论 LIS，我们发现本质上怼他有贡献的区间其实就是 dfn 序上的一段区间，这样启示我们可以用一个维护区间最大值的线段树来完成。</p>
+<p>我们考虑一个路径本质上就是这样的两条线段组成，有可能端点的 lca 在 LIS 上，也有可能不在，对于在的，显然是好处理的，考虑不在的。</p>
+<p>发现我们可以尝试枚举在 LIS 上的深度最浅的点，然后考虑找到一个不在它子树内却又比它的 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>h</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">h_i</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.84444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">h</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.31166399999999994em;"><span style="top:-2.5500000000000003em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> 更大的点，这样就可以求出一条路径的 LIS。</p>
+<p>发现这个东西是个偏序问题，只需要简单扫描线完成即可。</p>
+<p>下午把自己出的题做了一遍，有点屎，但挺有意思。</p>
+<h2 id="1229"><a class="markdownIt-Anchor" href="#1229">#</a> 12.29</h2>
+<p>不是刚出的题就被报出来有原？</p>
+<p>那别怪我出个 3500 了。</p>
+<blockquote>
+<p>回声落地，南风知意。</p>
+</blockquote>
+<p>这话绝了。</p>
+<p><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/discuss/1462905?page=7">神贴</a></p>
+<p>下午发现开了个新专题，趁没人抢了两个首 A。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P3605">P3605 [USACO17JAN] Promotion Counting P</a></li>
+</ul>
+<p>简单题。</p>
+<p>考虑这个玩意可以划到 dfn 序上，然后本质就是求一个区间内 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≥</mo><mi>v</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">\ge val</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719400000000001em;vertical-align:-0.13597em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.69444em;vertical-align:0em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span> 的数的数量，扫面线就做完了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P6136">P6136 【模板】普通平衡树（数据加强版）</a></li>
+</ul>
+<p>简单学了下 Treap 和 FHQ-Treap，有点暴力，但挺有意思。</p>
+<p>首先平衡树都是二叉搜索树，这种树普遍有个性质就是左子树的一定小于等于当前点，右子树一定大于等于当前点。</p>
+<p>Treap 的核心在于旋转操作（rotate），其本质就是让当前点的左或右子树的深度比当前点更浅，但最主要的是需要保证中序遍历的结果和序列一致。</p>
+<p>Treap 的旋转操作需要依赖于层数，所以可以通过给每个点赋一个随机权值，通过权值的比较来决定谁在上面。</p>
+<p>FHQ-Treap 则是把 rotate 变成分裂（split）和合并（merge）两种操作，只需要把原来的树分裂成一颗 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≥</mo><mi>v</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">\ge val</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719400000000001em;vertical-align:-0.13597em;"></span><span class="mrel">≥</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.69444em;vertical-align:0em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span> 一颗 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>&lt;</mo><mi>v</mi><mi>a</mi><mi>l</mi></mrow><annotation encoding="application/x-tex">&lt; val</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.5782em;vertical-align:-0.0391em;"></span><span class="mrel">&lt;</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.69444em;vertical-align:0em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">v</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.01968em;">l</span></span></span></span> 的树，分别处理最后合并就可以了，你会发现因为是一颗二叉搜索树，所以总体结构不会有改变。</p>
+<p>同时，FHQ-Treap 可以处理值域和区间两种问题，功能也十分强大，还可以可持久化。</p>
+<h2 id="1230"><a class="markdownIt-Anchor" href="#1230">#</a> 12.30</h2>
+<p>昨晚打了 Good Bye 2026，结果发现全世界都只会 A - E，F 至今不会。</p>
+<p>我说 D 比 E 难写多了吧。</p>
+<p>早上 11:00 返校就是爽。</p>
+<p>过来先把线段树合并的板题给写了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P3521">P3521 [POI 2011] ROT-Tree Rotations</a></li>
+</ul>
+<p>似乎很简单啊，考虑通过先序遍历建树的时候分别计算左儿子和右儿子换或者不换的代价，直接在 fa 处计算两个子树对答案的贡献就可以了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P3988">P3988 [SHOI2013] 发牌</a></li>
+</ul>
+<p>不是，这里面咋还有绿题啊。</p>
+<p>简单来说就是 FHQ-Treap 的板子，都不需要多看一眼。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://codeforces.com/problemset/problem/600/E">CF600E Lomsat gelral</a></li>
+</ul>
+<p>线段树合并的板子，但我差点想歪了。</p>
+<p>考虑线段树处理下区间众数和众数的和，合并的时候更新答案即可。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P5494">P5494 【模板】线段树分裂</a></li>
+</ul>
+<p>显然我是不会线段树分裂的，但我会 FHQ-Treap 啊，这两个东西的分裂操作其实本质一致，所以直接写 FHQ 就可以了。</p>
+<p>值得注意的是操作 1 不能直接合并，所以可以像并查集一样按秩合并。</p>
+<p>宋队吓哭了。</p>
+<p><img src="https://cdn.luogu.com.cn/upload/image_hosting/0ah10p3o.webp" srcset="/img/loading.gif" lazyload alt=""></p>
+<p>晚上去现场看了元旦晚会，咋 TBD 抢到了玩偶。</p>
+<h2 id="1231"><a class="markdownIt-Anchor" href="#1231">#</a> 12.31</h2>
+<p>2026 的最后一天。</p>
+<p>早上听了下 PLH 将我出的 3500 是不是有点太难了？</p>
+<p>写了一天的题，决定最后 1h 来写总结。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P2042">P2042 [NOI2005] 维护数列</a></li>
+</ul>
+<p>注意到插入总数是 <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≤</mo><mn>4</mn><mo>×</mo><mn>1</mn><msup><mn>0</mn><mn>6</mn></msup></mrow><annotation encoding="application/x-tex">\le 4 \times 10^6</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7719400000000001em;vertical-align:-0.13597em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2777777777777778em;"></span></span><span class="base"><span class="strut" style="height:0.72777em;vertical-align:-0.08333em;"></span><span class="mord">4</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span><span class="mbin">×</span><span class="mspace" style="margin-right:0.2222222222222222em;"></span></span><span class="base"><span class="strut" style="height:0.8141079999999999em;vertical-align:0em;"></span><span class="mord">1</span><span class="mord"><span class="mord">0</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141079999999999em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="sizing reset-size6 size3 mtight"><span class="mord mtight">6</span></span></span></span></span></span></span></span></span></span></span> 的，所以你可以暴力填数，但似乎区间覆盖不算在这里面，所以可以记录下个数，split 时手动分割就可以了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P4309">P4309 [TJOI2013] 最长上升子序列</a></li>
+</ul>
+<p>做法很多啊，但你发现比我权值小的一定比我更早出现，所以显然我在添加进去时就可以计算答案了，这里直接平衡树就可以了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P2596">P2596 [ZJOI2006] 书架</a></li>
+</ul>
+<p>有点意思的一道题。</p>
+<p>考虑到两个查询不好同时维护，这里卡了我有一会儿。</p>
+<p>考虑我们可以知道一个书在平衡树上对应的点，又发现如果我需要计算它的排名只需要一直向他的父亲跳，如果它属于右子树就可以加上排名，左子树显然就不加。</p>
+<p>如此两个查询就解决了，这样前几个询问也是简单的，重写一下 split 和 merge 函数就可以了。</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/problem/P3224">P3224 [HNOI2012] 永无乡</a></li>
+</ul>
+<p>专题的最后一道题。</p>
+<p>显然考虑线段树合并，同时用并查集处理下联通信息，这题就做完了。</p>
+<p>别看每道题记得不多就以为我水，其实是每个题都有点板而码量又有点大。</p>
+<p>最后把 2026 日记合并了，2026 年初我定了几个目标：</p>
+<ul>
+<li>出一场公开赛</li>
+<li>CF 2000+</li>
+<li>NOIP 2026 一等高分</li>
+<li>拥有自己的第一个项目</li>
+</ul>
+<p>现在对应的完成情况如下：</p>
+<ul>
+<li>出了一半，还差个 T4 预计春节左右可以通过</li>
+<li>差一步美满（max. candidate master, 1923）</li>
+<li>也算作完成</li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/dkhwzq0e">Verdict Judge・使用说明</a> &amp; <a target="_blank" rel="noopener" href="https://github.com/Pt-ll/verdict-judge">Github 仓库</a></li>
+</ul>
+<p>下面是 2026 年一些文章的集合，按照时间排序。</p>
+<p>首先是题解：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/yr9i1x6x">关于一种计数的讨论、ARC212C Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/ggr64tnm">CF2208D2 Tree Orientation (Hard Version) Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/oejrgi20">CF2211C2 Equal Multisets (Hard Version) Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/8p013wjt">P15567 [COCI 2025/2026 #5] 五步 / Pet Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/4q7gzth6">CF2217D Flip the Bit (Hard Version) Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/2patxe2z">P14645 [POI 2025/2026 #1] 传话 / Dostawy Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/4o9l18mp">CF2220E/CF2219C Coloring a Red Black Tree Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/7qxzdaea">P15093 [UOI 2025 II Stage] Odd Rows Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/br6ai1u9">CF2226D Reserved Reversals Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/4ee6fdo7">P14779 [COCI 2025/2026 #3] 宴会 / Domjenak Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/4dz99rr2">P9100 [PA 2020] Miny Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/qku23evs">P8208 [THUPC 2022 初赛] 骰子旅行 Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/su7y2kc4">P9474 [yLOI2022] 长安幻世绘 Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/5685gpy7">CF2247D2 XOR Sorting (Hard Version) Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/vmt60j1i">P11699 [ROIR 2025] 酸雨 Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/lp715u88">CF2249D Xor Permutation Matrix</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/yjrcvtw0">P12742 [POI 2016 R3] 信使 Messenger Solution</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/lrehntu3">CF1313E Concatenation with intersection Solution</a></li>
+</ul>
+<p>接着是游记：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/u2tabc5r">热烈祝贺【数据删除】拿下了【数据删除】的分数（2026 省选游记）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/l3008s0e">SCCPC &amp; CQCPC 2026 游记</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/37r1onqw">这才是大心脏（CSP2026 游记）</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/zoih9c0i">关于进一步优化部分分设置的梯度平滑性（NOIP 2026 游记）</a></li>
+</ul>
+<p>最后是记录：</p>
+<ul>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/o1v52pxv">2026 晚练记录</a></li>
+<li><a target="_blank" rel="noopener" href="https://www.luogu.com.cn/article/yqroqzi0">组合计数记录</a></li>
+</ul>
+<p>上述共计 24 个相关文档，算上这篇文章就共计 25 个了。</p>
+<p>我这个人很难坚持一件事情走到现在，为数不多能让我略感骄傲的可能就是一直写日记吧。</p>
+<p><img src="https://cdn.luogu.com.cn/upload/image_hosting/l23p0wyz.webp" srcset="/img/loading.gif" lazyload alt=""></p>
+<p>CF 做的 2026 年度总结，你谷学学人家。</p>
+<p>以上是 Pt.ll/Ptzyc 在 2026 的全部记录了，本文共计 99000 字 &amp; 4900 行，感谢各位的阅读。</p>
 
                 
               </div>
